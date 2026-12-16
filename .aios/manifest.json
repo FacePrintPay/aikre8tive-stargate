@@ -1,0 +1,23 @@
+{
+  "service": "aikre8tive-stargate",
+  "repo": "FacePrintPay/aikre8tive-stargate",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": true,
+  "upstream_repo": "TheKre8tive/aikre8tive-stargate",
+  "original_developer": "TheKre8tive",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate",
+  "system_graph_webview": "https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate",
+  "stack": {
+    "Python": 35,
+    "HTML": 22,
+    "CSS": 1,
+    "JS": 10,
+    "TS": 2,
+    "Shell": 32
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
