@@ -1,124 +1,14 @@
 # aikre8tive-stargate
 
-- agent_memory.json
-- arcai_deploy.sh
-- broadcast_whisper_echo.sh
-- buzzblast.sh
-- deploy_agents.sh
-- final_sync.sh
-- fix_aiapirepo.sh
-- git_autocommit.sh
-- inject_versedna.sh
-- launch_presskit.sh
-- package-lock.json
-- package.json
-- pushed_apis.json
-- reactivate_planetary_agents.sh
-- send_echo_trace.sh
-- sovereign_push_everywhere.sh
-- start_backend.sh
-- vercel.json
-- whisper_auto_loop.sh
-- agents/agent_alpha.sh
-- agents/agent_beta.sh
-- agents/auto_deprecate_agent.py
-- agents/ping_agents.sh
-- agents/sec_auditx.py
-- agents/AiTrek/agent_config.json
-- agents/AlfAi/agent_config.json
-- agents/Alpi/agent_config.json
-- agents/CacheF/agent_config.json
-- agents/Chronos/agent_config.json
-- agents/ComandR/agent_config.json
-- agents/Echo/agent_config.json
-- agents/Explorer/agent_config.json
-- agents/Grail/agent_config.json
-- agents/Kinect/agent_config.json
-- agents/KoreSync/agent_config.json
-- agents/Ledger/agent_config.json
-- agents/MyBUY'o/agent_config.json
-- agents/Nexus/agent_config.json
-- agents/NoTeTaL/agent_config.json
-- agents/PR/agent_config.json
-- agents/Recon/agent_config.json
-- agents/SCAF/agent_config.json
-- agents/Shado/agent_config.json
-- agents/Starg8/agent_config.json
-- agents/Swifty/agent_config.json
-- agents/Synthi/agent_config.json
-- agents/VerseBot/agent_config.json
-- agents/ZaLe/agent_config.json
-- agents/Zion/agent_config.json
-- agents/obx7/manifest.json
-- ai-kre8tive-stargate/next.config.js
-- ai-kre8tive-stargate/next.config.ts
-- ai-kre8tive-stargate/package-lock.json
-- ai-kre8tive-stargate/package.json
-- ai-kre8tive-stargate/postcss.config.js
-- ai-kre8tive-stargate/tailwind.config.js
-- ai-kre8tive-stargate/tsconfig.json
-- ai-kre8tive-stargate/vercel.json
-- ai-kre8tive-stargate/vite.config.js
-- ai-kre8tive-stargate/lib/storage.ts
-- backend/agents/Callisto.py
-- backend/agents/Ceres.py
-- backend/agents/Charon.py
-- backend/agents/Deimos.py
-- backend/agents/Earth.py
-- backend/agents/Enceladus.py
-- backend/agents/Eris.py
-- backend/agents/Europa.py
-- backend/agents/Ganymede.py
-- backend/agents/Haumea.py
-- backend/agents/Io.py
-- backend/agents/Jupiter.py
-- backend/agents/Luna.py
-- backend/agents/Makemake.py
-- backend/agents/Mars.py
-- backend/agents/Matrix.py
-- backend/agents/Mercury.py
-- backend/agents/Neptune.py
-- backend/agents/Phobos.py
-- backend/agents/Pluto.py
-- backend/agents/Recon.py
-- backend/agents/Saturn.py
-- backend/agents/Sun.py
-- backend/agents/Titan.py
-- backend/agents/Triton.py
-- backend/agents/Uranus.py
-- backend/agents/Venus.py
-- components/Brand.js
-- data/agents/system_agents.json
-- docs/sovereign_manifesto.md
-- logs/echo_mimic_report.md
-- logs/sovereign_broadcast_payload.md
-- platform/bashit_deploy.sh
-- platform/deploy_linked2.sh
-- platform/deploy_log_dialog.sh
-- platform/generate_vscode_configs.sh
-- platform/middleware.js
-- platform/rebuild_percellify.sh
-- platform/run_whispersync.sh
-- platform/run_whispersync_agent.sh
-- platform/setup_pingpang_demo.sh
-- platform/setup_vscode.sh
-- platform/tailwind_view.sh
-- platform/vercel.json
-- platform/.vscode/launch.json
-- platform/.vscode/tasks.json
-- platform/PingPangDemo/backend/main.py
-- platform/PlanetaryAgentsDeployment/agents/mars/app.py
-- platform/logs/vercel.json
-- platform/planetary-deployment/deploy-agents.sh
-- platform/planetary-deployment/main.py
-- platform/scripts/generate_qr_affiliate.sh
-- platform/scripts/install_qrencode.sh
-- platform/server/qr_server.py
-- scripts/whisper_holiday_bash.sh
-- src/agent_loop.py
-- src/ecosystem.25agents.config.js
-- src/ecosystem.config.js
-- src/generate_sovereign_files.py
-- src/next.config.js
-- src/vite.config.js
-- tests/test.sh
+**Sovereign AIOS Node** • `FacePrintPay/aikre8tive-stargate` • License: `Apache-2.0`
+
+- **Forked Dependent Of:** `TheKre8tive/aikre8tive-stargate` (Original Developer: `@TheKre8tive`)
+## Sovereign AIOS Vertical Integration
+- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
+- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate)
+- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate)
+- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
+- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/aikre8tive-stargate_aios.ipynb` | `Dockerfile` | `vercel.json`
+
+## Verified Codebase Stack (195 Files)
+`{"Python": 35, "HTML": 22, "CSS": 1, "JS": 10, "TS": 2, "Shell": 32}`
