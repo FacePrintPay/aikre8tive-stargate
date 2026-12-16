@@ -7,3 +7,7 @@ whisper.log
 .env.tokens
 *.secret
 .env*.local
+node_modules/
+*.bak
+*.log
+__pycache__/
