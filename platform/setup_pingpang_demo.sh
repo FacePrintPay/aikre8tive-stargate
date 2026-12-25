@@ -181,5 +181,3 @@ echo "Setup complete."
 echo "Run backend server: cd $BACKEND_DIR && uvicorn main:app --reload"
 echo "Serve frontend: cd $FRONTEND_DIR && npx live-server"
 EOF
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=setup_pingpang_demo.sh

@@ -408,5 +408,3 @@ async def ai_mastering_task(track_id: str):
 async def start_mastering(track_id: str, background_tasks: BackgroundTasks):
     background_tasks.add_task(ai_mastering_task, track_id)
     return {"status": "mastering started", "track_id": track_id}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=setup_vscode.sh

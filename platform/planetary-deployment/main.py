@@ -29,5 +29,3 @@ echo "Starting deployment..."
 # Your real deployment commands go here
 sleep 2
 echo "Deployment script completed successfully."
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=main.py
