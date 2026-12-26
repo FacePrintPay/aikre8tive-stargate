@@ -1,17 +1,29 @@
 # aikre8tive-stargate
 
-**Sovereign AIOS Node** • `FacePrintPay/aikre8tive-stargate` • License: `Apache-2.0`
+aikre8tive-stargate — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 15 verified DB capabilities and 203 tracked modules with RPA + NLP build automation.
 
-- **Forked Dependent Of:** `TheKre8tive/aikre8tive-stargate` (Original Developer: `@TheKre8tive`)
-## Sovereign AIOS Vertical Integration
-- **Layer:** `LAYER_2_DOMAIN_ENGINES` — Backend compute, FastAPI microservice & sovereign engine.
-- **Connected Obsidian WebView:** [Open Obsidian Vault WebView](https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate)
-- **Full System Graph (`graph_data.json.gz`):** [Open C25 Graph Viewer](https://github.io?node=aikre8tive-stargate&repo=FacePrintPay/aikre8tive-stargate)
-- **Chained Entrypoint:** `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
-- **Assets:** `canvas.html` | `sponsorship.html` | `notebooks/aikre8tive-stargate_aios.ipynb` | `Dockerfile` | `vercel.json`
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-## Verified Codebase Stack (195 Files)
-`{"Python": 35, "HTML": 22, "CSS": 1, "JS": 10, "TS": 2, "Shell": 32}`
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Verified Capabilities (`master_index.db`)
+| Domain | Method | Endpoint | Source |
+|---|---|---|---|
+| `infra_devops` | `GET` | `/api/health` | `app.py` |
+| `infra_devops` | `GET` | `/healthz` | `platform/setup_pingpang_demo.sh` |
+| `general_platform` | `POST` | `/run-task` | `platform/setup_pingpang_demo.sh` |
+| `general_platform` | `POST` | `/upload-track` | `platform/setup_vscode.sh` |
+| `general_platform` | `POST` | `/run-voice-clone` | `platform/setup_vscode.sh` |
+| `identity_auth` | `POST` | `/start-whisper-session` | `platform/setup_vscode.sh` |
+| `general_platform` | `POST` | `/mint-nft` | `platform/setup_vscode.sh` |
+| `general_platform` | `POST` | `/start-mastering` | `platform/setup_vscode.sh` |
+| `agent_orchestration` | `GET` | `/` | `platform/planetary-deployment/main.py` |
+| `agent_orchestration` | `POST` | `/trigger-deployment` | `platform/planetary-deployment/main.py` |
+| `general_platform` | `ANY` | `/` | `platform/server/qr_server.py` |
+| `general_platform` | `ANY` | `/qr_affiliate.png` | `platform/server/qr_server.py` |
+| `general_platform` | `ANY` | `/log_click` | `platform/server/qr_server.py` |
+| `general_platform` | `ANY` | `/pixel.gif` | `platform/server/qr_server.py` |
+| `general_platform` | `ANY` | `/redirect` | `platform/server/qr_server.py` |
